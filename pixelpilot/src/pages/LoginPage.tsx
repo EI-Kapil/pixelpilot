@@ -3,7 +3,11 @@ import { TextField } from '../components/TextField'
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
-export function LoginPage() {
+interface LoginPageProps {
+  onNavigateToSignup: () => void
+}
+
+export function LoginPage({ onNavigateToSignup }: LoginPageProps) {
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
   const [errors, setErrors] = useState<{ email?: string; password?: string }>({})
@@ -118,7 +122,11 @@ export function LoginPage() {
             <p className="mt-[19px] text-center text-[16px] leading-[40px] tracking-[1.28px] text-black">
               Don’t have an account?{' '}
               <a
-                href="#"
+                href="/signup"
+                onClick={(event) => {
+                  event.preventDefault()
+                  onNavigateToSignup()
+                }}
                 className="font-extrabold text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
               >
                 Signup Here
