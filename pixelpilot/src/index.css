@@ -1,1 +1,9 @@
 @import "tailwindcss";
+
+@theme {
+  --color-primary: #5b86e5;
+  --color-primary-overlay: rgba(91, 134, 229, 0.51);
+  --color-logo-letter: #abc1f2;
+  --color-label: #9d9d9d;
+  --color-card-border: #dbdbdb;
+}

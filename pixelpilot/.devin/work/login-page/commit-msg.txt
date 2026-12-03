@@ -1,0 +1,12 @@
+feat(auth): add login page as the app's first screen
+
+- Add LoginPage matching the Figma design (blue card split, hero
+  text, logo "S", underline fields, Login button, signup link)
+- Add reusable TextField component with controlled inputs and
+  accessible validation
+- Define design tokens in @theme, download Figma assets into
+  src/assets/, wire LoginPage into App.tsx
+- Ignore .devin/work/ in .gitignore
+
+Built from Figma: https://www.figma.com/design/fgFNx2u9oVv417tf1FpxKZ/Signup-and-Login--Community-?node-id=4-78
+Code review: approved after 1 round(s)
